@@ -151,4 +151,4 @@ flutter analyze
 
 ---
 
-*Proyek ini dikembangkan untuk **UNITY #14 - UNESA** | Gizilens - Solusi Inovatif Kesehatan Ibu & Anak.*
+Gizilens - Solusi Inovatif Kesehatan Ibu & Anak.*
